@@ -1,0 +1,18 @@
+plugins { id 'java' }
+
+repositories { mavenCentral() }
+
+dependencies {
+    implementation 'org.apache.kafka:kafka-clients:3.9.0'
+    runtimeOnly 'org.slf4j:slf4j-nop:2.0.16'
+}
+
+tasks.register('runProducer', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'Producer'
+}
+
+tasks.register('runConsumer', JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'Consumer'
+}

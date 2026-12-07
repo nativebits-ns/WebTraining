@@ -1,0 +1,50 @@
+# Compiled class files & Java build outputs
+*.class
+target/
+build/
+out/
+*.jar
+*.war
+*.ear
+
+# Maven wrapper & local cache
+.mvn/
+!mvn
+!mvnw
+!mvnw.cmd
+
+# Gradle
+.gradle/
+!gradle-wrapper.jar
+
+# IDEs & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+.project
+.classpath
+.settings/
+*.swp
+*.swo
+*~
+
+# Logs & temporary/runtime files
+*.log
+logs/
+*.tmp
+*.bak
+*.pid
+.DS_Store
+Thumbs.db
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Docker / Kafka local volume dumps (if mounted locally)
+kafka-data/
